@@ -1,67 +1,15 @@
-# Python
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 .Python
-*.pyc
-venv/
 env/
+venv/
 ENV/
-.venv
-
-# Database
 *.db
 *.sqlite
 *.sqlite3
 app.db
-
-# Environment variables
 .env
-.env.local
+.venv
 
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-
-# OS
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Node.js (Frontend)
-ai-project/prj/node_modules/
-ai-project/prj/dist/
-ai-project/prj/build/
-ai-project/prj/.vite/
-ai-project/prj/npm-debug.log*
-ai-project/prj/yarn-debug.log*
-ai-project/prj/yarn-error.log*
-ai-project/prj/pnpm-debug.log*
-ai-project/prj/.env
-ai-project/prj/.env.local
-ai-project/prj/.env.production
-
-# Logs
-*.log
-logs/
-
-# Testing
-.pytest_cache/
-.coverage
-htmlcov/
-.tox/
-
-# Temporary files
-*.tmp
-*.bak
-*.swp
-.cache/
-
-# Build artifacts
-*.egg-info/
-dist/
-build/
